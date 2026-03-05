@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+
+# Local data (videos, transplants, thumbnails)
+Loom_Backup/
+
+# Environment variables (Sensitive)
+.env
+
+# Build outputs
+viewer/dist/
+viewer/node_modules/
+
+# OS files
+.DS_Store
+
+# Temporary files
+tmp/
+*.log
+*.png
+*.webp
+*.jpg
