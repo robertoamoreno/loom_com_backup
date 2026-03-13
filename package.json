@@ -1,14 +1,29 @@
 {
   "name": "loom-offline",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Download, archive, and browse your entire Loom video library offline",
+  "main": "backup.js",
   "scripts": {
+    "backup": "node backup.js",
+    "start": "cd viewer && node server.cjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "loom",
+    "video-backup",
+    "offline-viewer",
+    "self-hosted",
+    "loom-downloader",
+    "video-archive",
+    "ffmpeg",
+    "hls"
+  ],
+  "author": "Roberto Moreno",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robertoamoreno/loom_com_backup.git"
+  },
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.3.1",

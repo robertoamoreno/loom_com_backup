@@ -20,3 +20,12 @@ tmp/
 *.png
 *.webp
 *.jpg
+
+# Dev-only / Claude Code
+.claude/
+.claude-flow/
+.mcp.json
+CLAUDE.md
+
+# User-local backup config
+.backup-config.json
