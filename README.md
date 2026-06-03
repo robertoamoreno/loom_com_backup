@@ -38,7 +38,7 @@ Self-hosted tool to back up your complete Loom video library — MP4s, transcrip
 
 ```bash
 git clone https://github.com/robertoamoreno/loom_com_backup.git
-cd loom-offline
+cd loom_com_backup
 npm install
 cd viewer && npm install
 ```
